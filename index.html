@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda Dinámica</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Mi Tienda Tech</h1>
+  </header>
+
+  <main class="container">
+    <!-- Sección de filtros -->
+    <section id="filters" class="filters">
+      <h2>Filtros</h2>
+      <label for="priceFilter">Filtrar por precio máximo:</label>
+      <input type="number" id="priceFilter" placeholder="Ej: 500" />
+      <button id="applyFilter">Aplicar filtro</button>
+    </section>
+
+    <!-- Sección donde aparecerán los productos -->
+    <section id="product-list" class="product-list">
+      <!-- Las tarjetas de productos se generan dinámicamente -->
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Mi Tienda Tech</p>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
